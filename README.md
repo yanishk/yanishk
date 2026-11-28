@@ -33,8 +33,6 @@ Backend / full stack developer, final-year student at [Epitech](https://www.epit
   </tr>
 </table>
 
-Also: [**The Plazza**](https://github.com/yanishk/theplazza) (multi-process pizzeria simulation in C++) · [**42sh**](https://github.com/yanishk/42sh) (tcsh-like shell in C) · [**myteams**](https://github.com/yanishk/myteams) (Teams-like chat server and CLI client in C) · [**image_compressor**](https://github.com/yanishk/image_compressor) (k-means colour compressor in Haskell) · [**wolfram**](https://github.com/yanishk/wolfram) (elementary cellular automata in Haskell)
-
 #### Stack
 
 <img src="https://skillicons.dev/icons?i=ts,nodejs,adonis,react,go,cpp,py,postgres,mysql,docker,githubactions&perline=11" alt="TypeScript, Node.js, AdonisJS, React, Go, C++, Python, PostgreSQL, MySQL, Docker, GitHub Actions" height="40">
