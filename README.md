@@ -1,7 +1,5 @@
 Backend / full stack developer, final-year student at [Epitech](https://www.epitech.eu/) Paris. I mostly build backends in TypeScript and Go.
 
-💼 [LinkedIn](https://www.linkedin.com/in/yanis-harkouk) · 📍 Paris
-
 🎮 Currently working on [**PlayForward**](https://playforward.fr): indie video game recommendations based on what you play.
 
 <a href="https://playforward.fr"><img src="assets/playforward.gif" alt="PlayForward home page"></a>
