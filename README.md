@@ -1,4 +1,4 @@
-Software engineering student at [Epitech](https://www.epitech.eu/) Paris. I mostly build backends and systems software, in TypeScript, Go and C++.
+Backend / full stack developer, final-year student at [Epitech](https://www.epitech.eu/) Paris. I mostly build backends in TypeScript and Go.
 
 💼 [LinkedIn](https://www.linkedin.com/in/yanis-harkouk) · 📍 Paris
 
@@ -49,4 +49,4 @@ Also: [**The Plazza**](https://github.com/yanishk/theplazza) (multi-process pizz
 
 #### Stack
 
-<img src="https://skillicons.dev/icons?i=ts,go,c,cpp,py,nodejs,postgres,docker,githubactions&perline=9" alt="TypeScript, Go, C, C++, Python, Node.js, PostgreSQL, Docker, GitHub Actions" height="40">
+<img src="https://skillicons.dev/icons?i=ts,nodejs,adonis,react,go,cpp,py,postgres,mysql,docker,githubactions&perline=11" alt="TypeScript, Node.js, AdonisJS, React, Go, C++, Python, PostgreSQL, MySQL, Docker, GitHub Actions" height="40">
